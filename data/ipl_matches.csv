@@ -1,0 +1,117 @@
+match_id,season,team1,team2,toss_winner,toss_decision,first_batting_team,first_innings_score,first_innings_wickets,second_batting_team,second_innings_score,second_innings_wickets,winner,win_by_runs,win_by_wickets,player_of_match,venue,city
+1,2020,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,bat,Kolkata Knight Riders,194,7,Delhi Capitals,153,5,Kolkata Knight Riders,41,0,Andre Russell,"Eden Gardens, Kolkata",Kolkata
+2,2020,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,188,8,Sunrisers Hyderabad,122,8,Royal Challengers Bangalore,66,0,Dinesh Karthik,"M Chinnaswamy Stadium, Bangalore",Bangalore
+3,2020,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,Rajasthan Royals,208,9,Chennai Super Kings,125,4,Chennai Super Kings,0,5,Deepak Chahar,"MA Chidambaram Stadium, Chennai",Chennai
+4,2020,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,Kolkata Knight Riders,145,6,Punjab Kings,194,7,Kolkata Knight Riders,0,0,Shreyas Iyer,"Eden Gardens, Kolkata",Kolkata
+5,2020,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,Punjab Kings,175,8,Sunrisers Hyderabad,168,5,Punjab Kings,7,0,Arshdeep Singh,"Rajiv Gandhi Stadium, Hyderabad",Hyderabad
+6,2020,Mumbai Indians,Punjab Kings,Mumbai Indians,field,Punjab Kings,149,5,Mumbai Indians,187,6,Mumbai Indians,0,3,Hardik Pandya,"Wankhede Stadium, Mumbai",Mumbai
+7,2020,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,181,3,Mumbai Indians,208,6,Sunrisers Hyderabad,0,0,Kane Williamson,"Wankhede Stadium, Mumbai",Mumbai
+8,2020,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Chennai Super Kings,148,8,Sunrisers Hyderabad,137,6,Chennai Super Kings,11,0,Devon Conway,"MA Chidambaram Stadium, Chennai",Chennai
+9,2020,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,173,6,Royal Challengers Bangalore,127,7,Delhi Capitals,46,0,Mitchell Marsh,"M Chinnaswamy Stadium, Bangalore",Bangalore
+10,2020,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,Chennai Super Kings,168,10,Delhi Capitals,127,4,Delhi Capitals,0,1,Rishabh Pant,"MA Chidambaram Stadium, Chennai",Chennai
+11,2020,Delhi Capitals,Punjab Kings,Delhi Capitals,field,Punjab Kings,148,9,Delhi Capitals,159,10,Punjab Kings,0,0,Jonny Bairstow,"Arun Jaitley Stadium, Delhi",Delhi
+12,2020,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,Chennai Super Kings,208,7,Punjab Kings,206,8,Chennai Super Kings,2,0,MS Dhoni,"MA Chidambaram Stadium, Chennai",Chennai
+13,2020,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,198,7,Kolkata Knight Riders,110,5,Kolkata Knight Riders,0,2,Sunil Narine,"Eden Gardens, Kolkata",Kolkata
+14,2020,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,field,Rajasthan Royals,160,3,Royal Challengers Bangalore,179,8,Rajasthan Royals,0,0,Trent Boult,"M Chinnaswamy Stadium, Bangalore",Bangalore
+15,2020,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,Sunrisers Hyderabad,179,3,Rajasthan Royals,140,6,Rajasthan Royals,0,2,Sanju Samson,"Sawai Mansingh Stadium, Jaipur",Jaipur
+16,2020,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,bat,Mumbai Indians,156,10,Royal Challengers Bangalore,194,5,Royal Challengers Bangalore,0,5,Dinesh Karthik,"Wankhede Stadium, Mumbai",Mumbai
+17,2020,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,179,8,Kolkata Knight Riders,161,10,Kolkata Knight Riders,0,8,Shreyas Iyer,"M Chinnaswamy Stadium, Bangalore",Bangalore
+18,2020,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,Mumbai Indians,183,6,Kolkata Knight Riders,112,6,Kolkata Knight Riders,0,1,Shreyas Iyer,"Wankhede Stadium, Mumbai",Mumbai
+19,2020,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,144,4,Punjab Kings,152,6,Royal Challengers Bangalore,0,0,Faf du Plessis,"M Chinnaswamy Stadium, Bangalore",Bangalore
+20,2020,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat,Rajasthan Royals,213,10,Punjab Kings,183,6,Punjab Kings,0,8,Sam Curran,"Sawai Mansingh Stadium, Jaipur",Jaipur
+21,2020,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,Mumbai Indians,195,9,Rajasthan Royals,155,9,Rajasthan Royals,0,8,Sanju Samson,"Wankhede Stadium, Mumbai",Mumbai
+22,2020,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,Rajasthan Royals,183,4,Delhi Capitals,212,6,Delhi Capitals,0,4,David Warner,"Arun Jaitley Stadium, Delhi",Delhi
+23,2020,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,field,Royal Challengers Bangalore,163,10,Chennai Super Kings,145,6,Royal Challengers Bangalore,18,0,Virat Kohli,"MA Chidambaram Stadium, Chennai",Chennai
+24,2020,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,Chennai Super Kings,209,4,Kolkata Knight Riders,111,6,Kolkata Knight Riders,0,3,Pat Cummins,"MA Chidambaram Stadium, Chennai",Chennai
+25,2020,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,191,5,Delhi Capitals,117,9,Sunrisers Hyderabad,74,0,Kane Williamson,"Arun Jaitley Stadium, Delhi",Delhi
+26,2020,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Mumbai Indians,176,10,Chennai Super Kings,164,5,Chennai Super Kings,0,4,Ambati Rayudu,"Wankhede Stadium, Mumbai",Mumbai
+27,2020,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,Mumbai Indians,180,3,Delhi Capitals,117,10,Delhi Capitals,0,3,Rishabh Pant,"Wankhede Stadium, Mumbai",Mumbai
+28,2020,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat,Kolkata Knight Riders,148,6,Sunrisers Hyderabad,196,9,Kolkata Knight Riders,0,0,Shreyas Iyer,"Eden Gardens, Kolkata",Kolkata
+29,2021,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,149,6,Chennai Super Kings,178,7,Chennai Super Kings,0,3,Ambati Rayudu,"MA Chidambaram Stadium, Chennai",Chennai
+30,2021,Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,Chennai Super Kings,176,10,Mumbai Indians,130,7,Mumbai Indians,0,1,Kieron Pollard,"Wankhede Stadium, Mumbai",Mumbai
+31,2021,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,Delhi Capitals,173,4,Sunrisers Hyderabad,124,5,Delhi Capitals,49,0,Axar Patel,"Arun Jaitley Stadium, Delhi",Delhi
+32,2021,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,Sunrisers Hyderabad,166,7,Kolkata Knight Riders,197,10,Kolkata Knight Riders,0,5,Shreyas Iyer,"Eden Gardens, Kolkata",Kolkata
+33,2021,Rajasthan Royals,Punjab Kings,Punjab Kings,field,Rajasthan Royals,145,8,Punjab Kings,110,5,Rajasthan Royals,35,0,Yuzvendra Chahal,"Sawai Mansingh Stadium, Jaipur",Jaipur
+34,2021,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,Royal Challengers Bangalore,211,4,Rajasthan Royals,111,4,Rajasthan Royals,0,3,Shimron Hetmyer,"M Chinnaswamy Stadium, Bangalore",Bangalore
+35,2021,Chennai Super Kings,Punjab Kings,Punjab Kings,bat,Punjab Kings,195,3,Chennai Super Kings,126,7,Chennai Super Kings,0,6,MS Dhoni,"MA Chidambaram Stadium, Chennai",Chennai
+36,2021,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,Kolkata Knight Riders,153,9,Punjab Kings,155,5,Kolkata Knight Riders,0,0,Andre Russell,"Eden Gardens, Kolkata",Kolkata
+37,2021,Mumbai Indians,Punjab Kings,Mumbai Indians,field,Punjab Kings,143,8,Mumbai Indians,132,9,Punjab Kings,11,0,Liam Livingstone,"Wankhede Stadium, Mumbai",Mumbai
+38,2021,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,Mumbai Indians,188,10,Rajasthan Royals,114,6,Mumbai Indians,74,0,Jasprit Bumrah,"Wankhede Stadium, Mumbai",Mumbai
+39,2021,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,Royal Challengers Bangalore,169,3,Delhi Capitals,138,6,Delhi Capitals,0,7,Axar Patel,"M Chinnaswamy Stadium, Bangalore",Bangalore
+40,2021,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,Sunrisers Hyderabad,184,9,Mumbai Indians,192,8,Mumbai Indians,0,1,Rohit Sharma,"Wankhede Stadium, Mumbai",Mumbai
+41,2021,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,Sunrisers Hyderabad,144,9,Chennai Super Kings,123,8,Chennai Super Kings,0,6,Devon Conway,"MA Chidambaram Stadium, Chennai",Chennai
+42,2021,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,bat,Punjab Kings,172,9,Royal Challengers Bangalore,115,3,Royal Challengers Bangalore,0,4,Faf du Plessis,"M Chinnaswamy Stadium, Bangalore",Bangalore
+43,2021,Mumbai Indians,Delhi Capitals,Mumbai Indians,field,Delhi Capitals,180,4,Mumbai Indians,194,7,Delhi Capitals,0,0,Mitchell Marsh,"Wankhede Stadium, Mumbai",Mumbai
+44,2021,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Chennai Super Kings,191,7,Kolkata Knight Riders,199,5,Chennai Super Kings,0,0,Ravindra Jadeja,"MA Chidambaram Stadium, Chennai",Chennai
+45,2021,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,212,9,Chennai Super Kings,148,3,Rajasthan Royals,64,0,Yuzvendra Chahal,"MA Chidambaram Stadium, Chennai",Chennai
+46,2021,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,field,Sunrisers Hyderabad,214,8,Royal Challengers Bangalore,187,10,Royal Challengers Bangalore,0,8,Mohammed Siraj,"M Chinnaswamy Stadium, Bangalore",Bangalore
+47,2021,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,150,8,Delhi Capitals,146,4,Rajasthan Royals,4,0,Jos Buttler,"Arun Jaitley Stadium, Delhi",Delhi
+48,2021,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,Rajasthan Royals,158,3,Sunrisers Hyderabad,113,6,Rajasthan Royals,45,0,Trent Boult,"Sawai Mansingh Stadium, Jaipur",Jaipur
+49,2021,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,Royal Challengers Bangalore,213,9,Kolkata Knight Riders,134,10,Royal Challengers Bangalore,79,0,Mohammed Siraj,"M Chinnaswamy Stadium, Bangalore",Bangalore
+50,2021,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,Mumbai Indians,153,9,Kolkata Knight Riders,209,6,Kolkata Knight Riders,0,3,Rinku Singh,"Wankhede Stadium, Mumbai",Mumbai
+51,2021,Delhi Capitals,Punjab Kings,Delhi Capitals,bat,Delhi Capitals,155,5,Punjab Kings,168,10,Punjab Kings,0,6,Sam Curran,"Arun Jaitley Stadium, Delhi",Delhi
+52,2021,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,200,7,Mumbai Indians,167,6,Royal Challengers Bangalore,33,0,Faf du Plessis,"Wankhede Stadium, Mumbai",Mumbai
+53,2021,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,Rajasthan Royals,196,7,Kolkata Knight Riders,119,6,Rajasthan Royals,77,0,Yuzvendra Chahal,"Eden Gardens, Kolkata",Kolkata
+54,2021,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat,Punjab Kings,157,6,Sunrisers Hyderabad,129,9,Sunrisers Hyderabad,0,3,Aiden Markram,"Rajiv Gandhi Stadium, Hyderabad",Hyderabad
+55,2021,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Chennai Super Kings,182,10,Royal Challengers Bangalore,179,9,Chennai Super Kings,3,0,MS Dhoni,"MA Chidambaram Stadium, Chennai",Chennai
+56,2021,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,Kolkata Knight Riders,214,3,Delhi Capitals,199,9,Delhi Capitals,0,8,Rishabh Pant,"Eden Gardens, Kolkata",Kolkata
+57,2022,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Chennai Super Kings,150,3,Royal Challengers Bangalore,170,3,Chennai Super Kings,0,0,Ambati Rayudu,"MA Chidambaram Stadium, Chennai",Chennai
+58,2022,Mumbai Indians,Gujarat Titans,Mumbai Indians,bat,Mumbai Indians,143,6,Gujarat Titans,141,3,Gujarat Titans,0,3,Shubman Gill,"Wankhede Stadium, Mumbai",Mumbai
+59,2022,Punjab Kings,Lucknow Super Giants,Lucknow Super Giants,bat,Lucknow Super Giants,212,10,Punjab Kings,137,7,Lucknow Super Giants,75,0,Marcus Stoinis,"Punjab Cricket Association Stadium, Mohali",Mohali
+60,2022,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,Chennai Super Kings,179,3,Delhi Capitals,123,7,Delhi Capitals,0,7,Anrich Nortje,"MA Chidambaram Stadium, Chennai",Chennai
+61,2022,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,Mumbai Indians,153,7,Delhi Capitals,199,4,Delhi Capitals,0,1,Axar Patel,"Wankhede Stadium, Mumbai",Mumbai
+62,2022,Delhi Capitals,Punjab Kings,Punjab Kings,bat,Punjab Kings,204,8,Delhi Capitals,192,3,Punjab Kings,12,0,Sam Curran,"Arun Jaitley Stadium, Delhi",Delhi
+63,2022,Lucknow Super Giants,Gujarat Titans,Lucknow Super Giants,field,Gujarat Titans,186,10,Lucknow Super Giants,191,5,Gujarat Titans,0,0,Mohammed Shami,"BRSABV Ekana Stadium, Lucknow",Lucknow
+64,2022,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Chennai Super Kings,199,7,Sunrisers Hyderabad,165,8,Sunrisers Hyderabad,0,4,Kane Williamson,"MA Chidambaram Stadium, Chennai",Chennai
+65,2022,Delhi Capitals,Lucknow Super Giants,Lucknow Super Giants,bat,Lucknow Super Giants,199,9,Delhi Capitals,182,8,Delhi Capitals,0,1,Anrich Nortje,"Arun Jaitley Stadium, Delhi",Delhi
+66,2022,Chennai Super Kings,Gujarat Titans,Chennai Super Kings,field,Gujarat Titans,167,7,Chennai Super Kings,155,8,Chennai Super Kings,0,5,Deepak Chahar,"MA Chidambaram Stadium, Chennai",Chennai
+67,2022,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,150,9,Sunrisers Hyderabad,140,10,Royal Challengers Bangalore,10,0,Dinesh Karthik,"M Chinnaswamy Stadium, Bangalore",Bangalore
+68,2022,Mumbai Indians,Lucknow Super Giants,Lucknow Super Giants,field,Mumbai Indians,197,3,Lucknow Super Giants,211,4,Lucknow Super Giants,0,5,Quinton de Kock,"Wankhede Stadium, Mumbai",Mumbai
+69,2022,Chennai Super Kings,Lucknow Super Giants,Chennai Super Kings,field,Lucknow Super Giants,214,10,Chennai Super Kings,157,8,Lucknow Super Giants,57,0,Ravi Bishnoi,"MA Chidambaram Stadium, Chennai",Chennai
+70,2022,Mumbai Indians,Punjab Kings,Punjab Kings,field,Mumbai Indians,174,7,Punjab Kings,149,6,Mumbai Indians,25,0,Rohit Sharma,"Wankhede Stadium, Mumbai",Mumbai
+71,2022,Kolkata Knight Riders,Gujarat Titans,Gujarat Titans,bat,Gujarat Titans,208,5,Kolkata Knight Riders,207,6,Gujarat Titans,1,0,Shubman Gill,"Eden Gardens, Kolkata",Kolkata
+72,2022,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Mumbai Indians,152,7,Kolkata Knight Riders,134,6,Kolkata Knight Riders,0,6,Andre Russell,"Wankhede Stadium, Mumbai",Mumbai
+73,2022,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,175,3,Delhi Capitals,115,7,Royal Challengers Bangalore,60,0,Glenn Maxwell,"M Chinnaswamy Stadium, Bangalore",Bangalore
+74,2022,Sunrisers Hyderabad,Gujarat Titans,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,213,10,Gujarat Titans,146,10,Gujarat Titans,0,8,Rashid Khan,"Rajiv Gandhi Stadium, Hyderabad",Hyderabad
+75,2022,Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,Chennai Super Kings,201,4,Mumbai Indians,124,9,Chennai Super Kings,77,0,Devon Conway,"Wankhede Stadium, Mumbai",Mumbai
+76,2022,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,159,7,Punjab Kings,213,4,Sunrisers Hyderabad,0,0,Aiden Markram,"Rajiv Gandhi Stadium, Hyderabad",Hyderabad
+77,2022,Punjab Kings,Gujarat Titans,Gujarat Titans,bat,Gujarat Titans,206,10,Punjab Kings,158,10,Punjab Kings,0,5,Jonny Bairstow,"Punjab Cricket Association Stadium, Mohali",Mohali
+78,2022,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,152,6,Mumbai Indians,207,6,Rajasthan Royals,0,0,Yuzvendra Chahal,"Wankhede Stadium, Mumbai",Mumbai
+79,2022,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,Rajasthan Royals,162,4,Sunrisers Hyderabad,180,5,Rajasthan Royals,0,0,Sanju Samson,"Sawai Mansingh Stadium, Jaipur",Jaipur
+80,2022,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Mumbai Indians,177,6,Sunrisers Hyderabad,114,7,Sunrisers Hyderabad,0,5,T Natarajan,"Wankhede Stadium, Mumbai",Mumbai
+81,2022,Royal Challengers Bangalore,Gujarat Titans,Royal Challengers Bangalore,field,Gujarat Titans,215,6,Royal Challengers Bangalore,194,9,Royal Challengers Bangalore,0,2,Dinesh Karthik,"M Chinnaswamy Stadium, Bangalore",Bangalore
+82,2022,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,Rajasthan Royals,158,3,Delhi Capitals,119,5,Rajasthan Royals,39,0,Yuzvendra Chahal,"Arun Jaitley Stadium, Delhi",Delhi
+83,2022,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,199,7,Kolkata Knight Riders,198,9,Kolkata Knight Riders,0,5,Rinku Singh,"Eden Gardens, Kolkata",Kolkata
+84,2022,Kolkata Knight Riders,Lucknow Super Giants,Lucknow Super Giants,bat,Lucknow Super Giants,145,8,Kolkata Knight Riders,165,7,Lucknow Super Giants,0,0,KL Rahul,"Eden Gardens, Kolkata",Kolkata
+85,2022,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,174,3,Punjab Kings,183,5,Royal Challengers Bangalore,0,0,Mohammed Siraj,"M Chinnaswamy Stadium, Bangalore",Bangalore
+86,2022,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,214,10,Chennai Super Kings,165,4,Kolkata Knight Riders,49,0,Pat Cummins,"MA Chidambaram Stadium, Chennai",Chennai
+87,2023,Sunrisers Hyderabad,Gujarat Titans,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,160,3,Gujarat Titans,149,9,Sunrisers Hyderabad,11,0,Kane Williamson,"Rajiv Gandhi Stadium, Hyderabad",Hyderabad
+88,2023,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,Punjab Kings,155,5,Rajasthan Royals,192,10,Punjab Kings,0,0,Arshdeep Singh,"Sawai Mansingh Stadium, Jaipur",Jaipur
+89,2023,Lucknow Super Giants,Gujarat Titans,Gujarat Titans,field,Lucknow Super Giants,200,10,Gujarat Titans,141,5,Lucknow Super Giants,59,0,Ravi Bishnoi,"BRSABV Ekana Stadium, Lucknow",Lucknow
+90,2023,Delhi Capitals,Punjab Kings,Delhi Capitals,bat,Delhi Capitals,175,9,Punjab Kings,208,8,Punjab Kings,0,5,Shikhar Dhawan,"Arun Jaitley Stadium, Delhi",Delhi
+91,2023,Delhi Capitals,Lucknow Super Giants,Lucknow Super Giants,field,Delhi Capitals,159,10,Lucknow Super Giants,167,8,Delhi Capitals,0,0,Axar Patel,"Arun Jaitley Stadium, Delhi",Delhi
+92,2023,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Rajasthan Royals,164,6,Sunrisers Hyderabad,199,9,Sunrisers Hyderabad,0,4,T Natarajan,"Sawai Mansingh Stadium, Jaipur",Jaipur
+93,2023,Chennai Super Kings,Lucknow Super Giants,Lucknow Super Giants,field,Chennai Super Kings,188,5,Lucknow Super Giants,159,10,Chennai Super Kings,29,0,MS Dhoni,"MA Chidambaram Stadium, Chennai",Chennai
+94,2023,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,196,10,Mumbai Indians,122,3,Rajasthan Royals,74,0,Jos Buttler,"Wankhede Stadium, Mumbai",Mumbai
+95,2023,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,Kolkata Knight Riders,200,7,Punjab Kings,210,8,Punjab Kings,0,7,Shikhar Dhawan,"Eden Gardens, Kolkata",Kolkata
+96,2023,Royal Challengers Bangalore,Gujarat Titans,Gujarat Titans,field,Royal Challengers Bangalore,202,3,Gujarat Titans,179,4,Royal Challengers Bangalore,23,0,Glenn Maxwell,"M Chinnaswamy Stadium, Bangalore",Bangalore
+97,2023,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,195,4,Rajasthan Royals,122,10,Royal Challengers Bangalore,73,0,Glenn Maxwell,"M Chinnaswamy Stadium, Bangalore",Bangalore
+98,2023,Kolkata Knight Riders,Lucknow Super Giants,Kolkata Knight Riders,bat,Kolkata Knight Riders,181,3,Lucknow Super Giants,211,7,Kolkata Knight Riders,0,0,Sunil Narine,"Eden Gardens, Kolkata",Kolkata
+99,2023,Mumbai Indians,Lucknow Super Giants,Lucknow Super Giants,bat,Lucknow Super Giants,171,9,Mumbai Indians,177,5,Mumbai Indians,0,3,Jasprit Bumrah,"Wankhede Stadium, Mumbai",Mumbai
+100,2023,Delhi Capitals,Gujarat Titans,Gujarat Titans,bat,Gujarat Titans,203,5,Delhi Capitals,184,6,Delhi Capitals,0,8,Axar Patel,"Arun Jaitley Stadium, Delhi",Delhi
+101,2023,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,199,5,Chennai Super Kings,146,4,Royal Challengers Bangalore,53,0,Mohammed Siraj,"MA Chidambaram Stadium, Chennai",Chennai
+102,2023,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,Chennai Super Kings,172,7,Delhi Capitals,168,6,Chennai Super Kings,4,0,Devon Conway,"MA Chidambaram Stadium, Chennai",Chennai
+103,2023,Rajasthan Royals,Lucknow Super Giants,Rajasthan Royals,bat,Rajasthan Royals,188,8,Lucknow Super Giants,183,7,Lucknow Super Giants,0,5,KL Rahul,"Sawai Mansingh Stadium, Jaipur",Jaipur
+104,2023,Sunrisers Hyderabad,Lucknow Super Giants,Lucknow Super Giants,bat,Lucknow Super Giants,212,3,Sunrisers Hyderabad,197,10,Lucknow Super Giants,15,0,Marcus Stoinis,"Rajiv Gandhi Stadium, Hyderabad",Hyderabad
+105,2023,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,164,7,Mumbai Indians,189,5,Royal Challengers Bangalore,0,0,Virat Kohli,"Wankhede Stadium, Mumbai",Mumbai
+106,2023,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Chennai Super Kings,144,8,Sunrisers Hyderabad,184,5,Chennai Super Kings,0,0,MS Dhoni,"MA Chidambaram Stadium, Chennai",Chennai
+107,2023,Chennai Super Kings,Punjab Kings,Punjab Kings,field,Chennai Super Kings,162,5,Punjab Kings,135,8,Chennai Super Kings,27,0,Deepak Chahar,"MA Chidambaram Stadium, Chennai",Chennai
+108,2023,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,Kolkata Knight Riders,201,7,Royal Challengers Bangalore,213,8,Royal Challengers Bangalore,0,2,Mohammed Siraj,"M Chinnaswamy Stadium, Bangalore",Bangalore
+109,2023,Rajasthan Royals,Gujarat Titans,Rajasthan Royals,bat,Rajasthan Royals,190,8,Gujarat Titans,212,4,Rajasthan Royals,0,0,Trent Boult,"Sawai Mansingh Stadium, Jaipur",Jaipur
+110,2023,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,198,7,Mumbai Indians,157,9,Mumbai Indians,0,6,Rohit Sharma,"Wankhede Stadium, Mumbai",Mumbai
+111,2023,Chennai Super Kings,Gujarat Titans,Gujarat Titans,bat,Gujarat Titans,211,6,Chennai Super Kings,151,4,Gujarat Titans,60,0,Mohammed Shami,"MA Chidambaram Stadium, Chennai",Chennai
+112,2023,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,157,3,Chennai Super Kings,115,7,Chennai Super Kings,0,8,MS Dhoni,"MA Chidambaram Stadium, Chennai",Chennai
+113,2023,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,bat,Kolkata Knight Riders,189,8,Delhi Capitals,168,9,Kolkata Knight Riders,21,0,Rinku Singh,"Eden Gardens, Kolkata",Kolkata
+114,2023,Mumbai Indians,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,202,9,Mumbai Indians,188,7,Delhi Capitals,14,0,Rishabh Pant,"Wankhede Stadium, Mumbai",Mumbai
+115,2023,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,Rajasthan Royals,196,8,Delhi Capitals,140,4,Delhi Capitals,0,6,Mitchell Marsh,"Arun Jaitley Stadium, Delhi",Delhi
+116,2023,Mumbai Indians,Gujarat Titans,Mumbai Indians,field,Gujarat Titans,175,4,Mumbai Indians,134,10,Mumbai Indians,0,2,Jasprit Bumrah,"Wankhede Stadium, Mumbai",Mumbai
